@@ -1,1 +1,1 @@
-# .github
+# Official Beam inc 🇧🇼
